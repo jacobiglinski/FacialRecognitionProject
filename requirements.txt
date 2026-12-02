@@ -1,0 +1,10 @@
+# Prebuilt dlib (no Visual Studio/CMake needed). Install with:
+#   pip install -r requirements.txt
+#   pip install face_recognition --no-deps
+setuptools<81
+dlib-bin
+numpy
+opencv-python
+face_recognition_models
+Click
+Pillow
